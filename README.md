@@ -1,4 +1,4 @@
-# Flask 主題網站（Web 應用程式開發）
+# 偶像主題網站（Flask）
 
 大二上「Web 應用程式開發」課程作品，用 Flask + HTML/CSS/JavaScript 製作的兩個偶像介紹網站。
 

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEVENTEEN</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styless_seventeen.css') }}">
+</head>
+
+<body> 
+  <div class="overlay"></div>
+  
+  <!-- 文字描述部分 -->
+  <div class="description">
+    <h1>SEVENTEEN</h1>
+    <p>韓國Pledis娛樂旗下的13人男子流行音樂團體<br>
+      由於有13個人+3個小分隊+1個團體，因此取名為Seventeen<br>
+      團體有「Hiphop Team」、「Vocal Team」、「Performance Team」三個小分隊<br>
+      以及「BSS」（夫碩順）和J&W（淨漢×圓佑）兩個子團體。</p>
+  </div>
+
+  <!-- 時間軸部分 -->
+  <div class="timeline">
+    <h2>演藝生涯</h2>
+    <ul>
+      <li>
+        <span><strong>2015 年</strong></span>
+        SEVENTEEN 正式出道，推出首張專輯《17 CARAT》。
+      </li>
+      <li>
+        <span><strong>2016 年</strong></span>
+        發行熱門專輯《LOVE & LETTER》，並舉辦首次世界巡演。
+      </li>
+      <li>
+        <span><strong>2019 年</strong> </span>
+        專輯《An Ode》獲得多項音樂大獎，聲名大噪。
+      </li>
+      <li>
+        <span><strong>2023 年</strong></span>
+        舉辦大型粉絲見面會，紀念出道 8 周年。
+      </li>
+    </ul>
+  </div>
+
+  <div class="album-section">
+    <h2>歷年專輯介紹</h2>
+    <div class="album-grid">
+      <!-- 專輯 1 -->
+      <div class="album-card">
+        <img src="{{ url_for('static', filename='Images/first.jpg') }}" alt="LOVE & LETTER">
+        <div class="album-info">
+          <h3>2016-LOVE & LETTER</h3>
+          <p>SEVENTEEN 的首張正規專輯，主打曲為耳熟能詳的VERY NICE。</p>
+        </div>
+      </div>
+      
+      <!-- 專輯 2 -->
+      <div class="album-card">
+        <img src="{{ url_for('static', filename='Images/facethesun.jpg') }}" alt="FACE THE SUN ">
+        <div class="album-info">
+          <h3>2022-FACE THE SUN</h3>
+          <p>Seventeen想成為像太陽般擁有巨大影響力的存在<br>
+            而「正視並揮別恐懼陰影，往太陽前進」是這次專輯的理念。<br>
+          曲目:Dar+ling、Hot、Ash</p>
+        </div>
+      </div>
+  
+      <!-- 專輯3 -->
+      <div class="album-card">
+        <img src="{{ url_for('static', filename='Images/mastero.jpg') }}" alt="17 IS RIGHT HERE">
+        <div class="album-info">
+          <h3>2024-17 IS RIGHT HERE</h3>
+          <p>展示了 SEVENTEEN 音樂風格的全新突破，融合多種音樂元素<br>
+            並以深情的歌詞和感染力十足的旋律打動粉絲。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- YouTube 影片區塊 -->
+  <div class="video-section">
+    <h2>推薦影片</h2>
+    <div class="video-wrapper">
+      <!-- 替換 src 為 YouTube 影片的連結 -->
+      <iframe 
+        src="https://www.youtube.com/embed/NTlpp2nLmYw"
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+</body>

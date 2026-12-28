@@ -1,0 +1,64 @@
+
+header {
+    background-color: #ffca57; /* 設定標題的底色 */
+    color: white; /* 設定標題文字顏色 */
+    text-align: center; /* 文字置中 */
+    padding: 20px 0; /* 上下內邊距 */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* 添加陰影效果 */
+    font-size: 40px;
+}
+/* 全局樣式 */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /* 垂直排列視頻 */
+    background-color: #fff7c4;
+    font-family: Arial, sans-serif;
+    min-height: 100vh; /* 確保頁面滿屏 */
+}
+/* 影片容器樣式 */
+#videoContainer {
+    display: flex;
+    flex-wrap: wrap; /* 當視窗寬度不足時，影片會自動換行 */
+    justify-content: center; /* 水平居中排列 */
+    gap: 20px; /* 影片之間的間距 */
+    margin: 20px;
+}
+/* YouTube 影片樣式 */
+iframe {
+    width: 560px; /* 預設 YouTube 影片寬度 */
+    height: 315px; /* 預設 YouTube 影片高度 */
+    border: none; /* 移除邊框 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* 添加陰影效果 */
+    border-radius: 8px; /* 圓角 */
+    z-index: 1;
+}
+#sakura-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: 0; /* 禁止影響其他元素互動 */
+}
+
+.sakura {
+    position: absolute;
+    top: -10px;
+    width: 20px;
+    height: 20px;
+    background-image: url('Images/櫻花.png'); /* 替換為你的櫻花圖案 */
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation: fall linear;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}

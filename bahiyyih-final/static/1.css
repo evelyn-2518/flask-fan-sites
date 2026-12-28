@@ -1,0 +1,14 @@
+body, html { /* 對 <html> 和 <body> 元素設置樣式 */
+    margin: 0; /* 移除外邊距，避免預設的空白影響布局 */
+    padding: 0; /* 移除內邊距，確保內容緊貼邊界 */
+    width: 100%; /* 設置寬度為視窗的 100% */
+    height: 100%; /* 設置高度為視窗的 100% */
+    display: flex; /* 使用 Flexbox 排版，方便內容居中 */
+    justify-content: center; /* 將子元素在水平方向居中 */
+    align-items: center; /* 將子元素在垂直方向居中 */
+    background-color: black; /* 將背景設置為黑色 */
+}
+#player { /* 對 ID 為 "player" 的元素設置樣式 */
+    width: 100%; /* 設置寬度為父元素的 100% */
+    height: 100%; /* 設置高度為父元素的 100% */
+}

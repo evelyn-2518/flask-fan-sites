@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styless_hoshi.css') }}">
+  <title>HOSHI</title>
+</head>
+<body>
+  <div class="container"></div>
+      
+  <!-- 半透明背景層 -->
+  <div class="overlay"></div>
+
+  <!-- 主要內容 -->
+  <div class="content">
+    <h1>關於 HOSHI</h1>
+    <p><strong>本名:權順榮<br>生日:1996/06/15<br>Performance Team隊長 : 負責主要編舞<br>#狂氣老虎#倉鼠#10:10小眼睛#全能Ace<br>小分隊:夫碩順</strong></p>
+  
+    <div class="photo-grid">
+      <div class="photo-and-text">
+        <img src="{{ url_for('static', filename='Images/5-1.jpg') }}" alt="hoshi照片 1">
+        <div class="text-intro">
+          <h2>TAMTAM</h2>
+          <p><strong>喜歡泡菜的老虎<br>和我在一起時 無時無刻都是幸福的一天</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="video-section">
+      <div class="description">
+      <h1>相關影片</h1>
+        <iframe width="560" height="315" 
+                src="https://www.youtube.com/embed/RyJlZy3SU6k" 
+                title="Hoshi-stay" frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+        </iframe>
+    </div>
+  </div>
+    
+  <div class="wiki-link">
+    <a href="https://zh.wikipedia.org/wiki/%E6%AC%8A%E9%A0%86%E6%A6%AE" target="_blank">
+        維基百科
+    </a>
+  </div>
+  
+
+  
+</body>
+
+</html>

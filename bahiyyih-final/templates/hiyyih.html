@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huening Bahiyyih</title>
+    <!-- 引入 css -->
+    <link href="{{ url_for('static', filename='st1.css') }}" rel="stylesheet">
+    <style>
+        .card .front {
+            background: url('{{ url_for("static", filename="Images/小火龍.jpeg") }}') no-repeat center/cover;
+        }
+        .card .back {
+            background: url('{{ url_for("static", filename="Images/伊葉.jpg") }}') no-repeat center/cover;
+        }
+        .sakura {
+            background-image: url('{{ url_for("static", filename="Images/櫻花.png") }}');
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <font face="Times New Roman"><b><a href="{{ url_for('timeline') }}" id="name-link">Huening Bahiyyih</a></b></font>
+    </header>
+    <div id="sakura-container"></div>
+    <div class="flip-container">
+        <div class="card" id="flipCard">
+            <div class="side front"></div>
+            <div class="side back"></div>
+        </div>
+        <p><font face="標楷體">
+        姓名:휴닝바히에<br>
+        生日:2004/07/27<br>
+        團體:Kep1er<br>
+        出道日:2022/01/03<br>
+        </font></p>
+        
+        <div id="buttonContainer">
+            <button class="circle-button" onclick="navigateTo('https://www.instagram.com/p/DDQ53ymSrJI/?img_index=1')">IG</button>
+            <button class="circle-button" onclick="navigateTo('{{ url_for('page2') }}')">VEDIO</button>
+            <button class="circle-button" onclick="navigateTo('{{ url_for('page3') }}')">FAMILY</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='scripts.js') }}"></script>
+</body>
+</html>

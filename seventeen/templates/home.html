@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEVENTEEN</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styless_home.css') }}">
+</head>
+
+<body> 
+    <div class="overlay"></div>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light" style="display: flex; align-items: center; justify-content: space-between;">
+                <!-- Logo -->
+                <a class="navbar-brand" href="#" style="display: flex; align-items: center;">
+                    <img src="{{ url_for('static', filename='Images/logo.jpg') }}" style="width:100px; margin-right: 50px;">
+                </a>
+
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav" style="display: flex; flex-direction: row; padding-left: 0; margin-bottom: 0;">
+                        <li class="nav-item" style="margin: 0 20px;">
+                            <a class="nav-link" href="{{ url_for('seventeen') }}"><strong>團體介紹</strong></a>
+                        </li>
+                        <li class="nav-item" style="margin: 0 20px;">
+                            <a class="nav-link" href="{{ url_for('second') }}"><strong>成員介紹</strong></a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- 中間文字內容 -->
+    <div class="content">
+        <h1>Welcome to Seventeen world !</h1>
+        <p>
+            SEVENTEEN 是一支來自韓國的男子音樂團體<br>
+            由13名成員組成，以團結、創新以及傑出的舞台表演而聞名<br>
+            藉由這個網站，帶您深入了解 SEVENTEEN 的世界！
+        </p>
+    </div>
+    
+</body>
+</html>
+

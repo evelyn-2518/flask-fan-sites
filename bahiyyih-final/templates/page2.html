@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube 視頻顯示</title>
+    <link rel="stylesheet" href="static/st2.css">
+    <style>.sakura {
+        background-image: url('{{ url_for("static", filename="Images/櫻花.png") }}');
+    }</style>
+</head>
+<header>
+    <font face="Times New Roman"><b>Huening Bahiyyih</b></font>
+</header>
+
+<body>
+    <div id="sakura-container"></div>
+    <div id="videoContainer">
+        <!-- 第一個 YouTube 影片 -->
+        <iframe 
+            src="https://www.youtube.com/embed/Hc6epjK9_mE" 
+            title="YouTube Video 1"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+            <!-- 設置允許的功能，比如自動播放、加速器、剪貼板讀寫等 -->
+        </iframe>
+
+        <!-- 第二個 YouTube 影片 -->
+        <iframe 
+            src="https://www.youtube.com/embed/JudFrv_wVHk" 
+            title="YouTube Video 2"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+    <script src="static/s2.js"></script> 
+</body>
+</html>

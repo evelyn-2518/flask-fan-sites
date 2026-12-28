@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huening Bahiyyih</title>
+    <!-- 引入 css -->
+    <link href="static/st3.css" rel="stylesheet">
+    <style>
+        #card1 .front {
+            background: url('{{ url_for("static", filename="Images/小火龍.jpeg") }}') no-repeat center/cover;
+        }
+        #card1 .back {
+            background: url('{{ url_for("static", filename="Images/伊葉2.jpg") }}') no-repeat center/cover;
+        }
+        #card2 .front {
+            background: url('{{ url_for("static", filename="Images/哼阿寧.jpg") }}') no-repeat center/cover;
+        }
+        #card2 .back {
+            background: url('{{ url_for("static", filename="Images/休寧.jpg") }}') no-repeat center/cover;
+        }
+        #card3 .front {
+            background: url('{{ url_for("static", filename="Images/貓.jpg") }}') no-repeat center/cover;
+        }
+        #card3 .back {
+            background: url('{{ url_for("static", filename="Images/姊姊.jpg") }}') no-repeat center/cover;
+        }
+        .sakura {
+            background-image: url('{{ url_for("static", filename="Images/櫻花.png") }}');
+        }
+    </style>
+</head>
+<body>
+    <div id="sakura-container"></div>
+        <!-- 標題部分 -->
+    <header>
+        <font face="Times New Roman"><b>Huening Bahiyyih</b></font>
+    </header>
+
+    <div class="flip-container">
+        <div class="card" id="card1">
+            <div class="side front"></div>
+            <div class="side back"></div>
+        </div>
+        <div class="card" id="card2" data-url="https://www.youtube.com/watch?v=GdXqlXFlCZc">
+            <div class="side front" ></div>
+            <div class="side back"></div>
+        </div>
+        <div class="card" id="card3" data-url="https://www.youtube.com/watch?v=VsvvGCq6Kbk">
+            <div class="side front"></div>
+            <div class="side back"></div>
+        </div>
+    </div>
+
+
+    <script src="static/s1.js"></script> 
+    </div>
+</body>
+</html>

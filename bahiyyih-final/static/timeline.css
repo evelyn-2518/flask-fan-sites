@@ -1,0 +1,57 @@
+/* 設置整個頁面的字體和背景 */
+body {
+    font-family: Arial, sans-serif; /* 設置字體為 Arial 或無襯線字體 */
+    background-color: #fff7c4; /* 設置頁面背景顏色為淡黃色 */
+    margin: 0; /* 移除頁面的外邊距 */
+    padding: 0; /* 移除頁面的內邊距 */
+}
+/* 設置頁面標頭的樣式 */
+header {
+    background-color: #ffca57; /* 設置標頭的背景顏色為橙色 */
+    color: white; /* 設置文字顏色為白色 */
+    text-align: center; /* 文字居中對齊 */
+    padding: 20px 0; /* 上下內邊距 20px */
+    font-size: 30px; /* 設置字體大小為 30px */
+}
+/* 設置時間線容器的樣式 */
+.timeline-container {
+    padding: 20px; /* 設置內邊距為 20px */
+    display: flex; /* 使用 Flexbox 排版 */
+    flex-direction: column; /* 設置子元素（時間線項目）垂直排列 */
+    gap: 20px; /* 設置時間線項目之間的間距為 20px */
+}
+/* 設置單個時間線項目的樣式 */
+.timeline-item {
+    background-color: #fff; /* 背景顏色設為白色 */
+    padding: 15px; /* 設置內邊距為 15px */
+    border-radius: 10px; /* 設置圓角邊框，半徑為 10px */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 添加陰影效果，模擬立體感 */
+    transform: translateX(-100%); /* 初始時，項目位於畫面左側外部 */
+    animation: slide-in 1s forwards; /* 設置滑入動畫，動畫持續時間為 1 秒 */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* 設置平滑的變換效果，持續時間 0.3 秒 */
+}
+/* 設置時間線項目日期的樣式 */
+.timeline-item .timeline-date {
+    font-weight: bold; /* 設置日期文字為粗體 */
+    color: #ff6347; /* 設置日期文字顏色為番茄紅 */
+}
+/* 設置時間線項目事件描述的樣式 */
+.timeline-item .timeline-event {
+    margin-top: 10px; /* 設置事件描述與日期的間距為 10px */
+    font-size: 18px; /* 設置事件描述的字體大小為 18px */
+}
+/* 設置時間線項目在滑鼠懸停時的效果 */
+.timeline-item:hover {
+    transform: scale(1.05); /* 當滑鼠懸停時，放大 1.05 倍 */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* 增強陰影效果，模擬更高的立體感 */
+    background-color: #ffe4b5; /* 背景顏色變為淺黃色，提供視覺反饋 */
+}
+/* 設置時間線項目滑入的動畫 */
+@keyframes slide-in {
+    0% {
+        transform: translateX(-100%); /* 動畫開始時，項目位於畫面左側外部 */
+    }
+    100% {
+        transform: translateX(0); /* 動畫結束時，項目移動到其正常位置 */
+    }
+}

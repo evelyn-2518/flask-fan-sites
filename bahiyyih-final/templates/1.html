@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自動播放影片並跳轉至9秒後</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='1.css') }}">
+</head>
+<body>
+    <!-- YouTube 影片容器 -->
+    <div id="player"></div>
+
+    <script src="{{ url_for('static', filename='1.js') }}"></script>
+    <!-- 引入 YouTube IFrame API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <!-- 這個 API 用於控制 YouTube 播放器，例如嵌入、控制播放等功能 -->
+</body>
+</html>
